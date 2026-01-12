@@ -1,0 +1,191 @@
+<style>
+/* Resetare și Stiluri Generale */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f2f5;
+}
+
+/* Header & Navigație */
+header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+nav {
+    background: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2a5298;
+    font-weight: 600;
+    margin: 0 20px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #1e3c72;
+    text-decoration: underline;
+}
+
+/* Containere și Secțiuni */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    margin-bottom: 30px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #1e3c72;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+}
+
+/* Profil și Imagine */
+.profile-area {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.profile-img-container {
+    text-align: center;
+}
+
+.profile-img-container img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #e1e8f0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.source-text {
+    font-size: 0.75rem;
+    color: #888;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+/* Link-uri și Butoane */
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.external-link {
+    display: block;
+    padding: 15px;
+    background: #f8f9fa;
+    color: #2a5298;
+    text-decoration: none;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.external-link:hover {
+    transform: translateX(5px);
+    background: #eef2f7;
+}
+
+.btn-download {
+    display: inline-block;
+    background: #27ae60;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+}
+
+.btn-download:hover {
+    background: #219150;
+}
+
+/* Formular Contact */
+form {
+    display: grid;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+button[type="submit"] {
+    background: #1e3c72;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #152a50;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* Adaptabilitate Mobile */
+@media (max-width: 768px) {
+    .profile-area {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
